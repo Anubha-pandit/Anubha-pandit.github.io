@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anubha Pandit's live portfolio and interactive study planner, built with HTML, CSS and JavaScript.">
+  <title>Anubha Pandit — Portfolio & Study Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Anubha Pandit home">AP<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#planner">Study Planner</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle colour theme">Dark mode</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Anubha Pandit</h1>
+        <p class="hero-lead">
+          A student at UCET, Hazaribagh, actively building my skills in web
+          development — one project, one commit and one live page at a time.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#planner">Try my live project</a>
+          <a class="button secondary" href="https://github.com/Anubha-pandit" target="_blank" rel="noopener noreferrer">View GitHub</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Current focus">
+        <p class="card-label">Current focus</p>
+        <h2>Learning by building</h2>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+        <p class="card-note">This page is itself a live project: designed, coded and published with GitHub Pages.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">About</p>
+      <h2>Growing as a developer</h2>
+      <p class="section-copy">
+        I am currently studying at UCET, Hazaribagh and working on improving my
+        technical skills through practical projects. My GitHub is where I practise,
+        experiment and share what I am learning.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow">Projects</p>
+      <h2>Things I have built and explored</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>My personal portfolio project, built while learning HTML.</p>
+          <a href="https://github.com/Anubha-pandit/1.html-project" target="_blank" rel="noopener noreferrer">Open repository</a>
+        </article>
+        <article class="project-card">
+          <h3>JavaScript Practice</h3>
+          <p>A code repository for learning JavaScript as a beginner.</p>
+          <a href="https://github.com/Anubha-pandit/javascript-" target="_blank" rel="noopener noreferrer">Open repository</a>
+        </article>
+        <article class="project-card">
+          <h3>HTML Project 2</h3>
+          <p>Another HTML project from my learning journey.</p>
+          <a href="https://github.com/Anubha-pandit/2.html-project" target="_blank" rel="noopener noreferrer">Open repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="planner" class="section planner-section">
+      <p class="eyebrow">Live interactive project</p>
+      <h2>Study Planner</h2>
+      <p class="section-copy">
+        Add study tasks, set a priority, tick them off and watch your progress grow.
+        Your tasks are saved in your browser, so they are still here when you return.
+      </p>
+
+      <div class="planner">
+        <form id="taskForm" class="task-form">
+          <div class="field">
+            <label for="taskTitle">Task</label>
+            <input id="taskTitle" name="taskTitle" type="text" placeholder="e.g. Revise JavaScript arrays" required maxlength="90">
+          </div>
+          <div class="field">
+            <label for="taskSubject">Subject</label>
+            <input id="taskSubject" name="taskSubject" type="text" placeholder="e.g. Web development" maxlength="40">
+          </div>
+          <div class="field">
+            <label for="taskPriority">Priority</label>
+            <select id="taskPriority" name="taskPriority">
+              <option value="High">High</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </div>
+          <button class="button primary" type="submit">Add task</button>
+        </form>
+
+        <div class="progress-wrap" aria-live="polite">
+          <div class="progress-heading">
+            <span id="progressText">0 of 0 tasks complete</span>
+            <strong id="progressPercent">0%</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Study progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyState" class="empty-state" hidden>No tasks yet. Add your first study task above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Anubha Pandit with HTML, CSS and JavaScript.</p>
+    <a href="https://github.com/Anubha-pandit/Anubha-pandit.github.io" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
