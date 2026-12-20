@@ -8,7 +8,7 @@ A live personal portfolio and interactive study planner built with HTML, CSS and
 
 ## About
 
-I am Anubha Pandit, a student at UCET, Hazaribagh, actively working on improving my web development skills by building and publishing practical projects.
+I am Anubha Pandit, a 4th-semester BTech Information Technology student at UCET, Hazaribagh, actively working on improving my web development skills by building and publishing practical projects.
 
 ## Features
 
