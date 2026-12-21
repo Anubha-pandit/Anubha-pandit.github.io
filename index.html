@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Anubha Pandit's live portfolio and interactive study planner, built with HTML, CSS and JavaScript.">
-  <title>Anubha Pandit — Portfolio & Study Planner</title>
+  <meta name="description" content="Anubha Pandit — third-year BTech Information Technology student at UCET Hazaribagh, aspiring AI/ML engineer and web developer. Live projects, internships and skills.">
+  <title>Anubha Pandit — AI/ML &amp; Web Development Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,8 +12,11 @@
     <a class="brand" href="#top" aria-label="Anubha Pandit home">AP<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
       <a href="#planner">Study Planner</a>
+      <a href="#contact">Contact</a>
     </nav>
     <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle colour theme">Dark mode</button>
   </header>
@@ -23,63 +26,171 @@
       <div class="hero-copy">
         <p class="eyebrow">Hello, I am</p>
         <h1>Anubha Pandit</h1>
+        <p class="hero-role">Aspiring AI/ML Engineer | Web Developer</p>
         <p class="hero-lead">
-          A third-year BTech Information Technology student at UCET, Hazaribagh, actively building my skills in web
-          development — one project, one commit and one live page at a time.
+          A third-year BTech Information Technology student at UCET, Hazaribagh (expected graduation 2028),
+          building skills in Python, machine learning, data structures &amp; algorithms, and front-end web
+          development — and seeking research internship opportunities.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#planner">Try my live project</a>
-          <a class="button secondary" href="https://github.com/Anubha-pandit" target="_blank" rel="noopener noreferrer">View GitHub</a>
+          <a class="button primary" href="#projects">View my projects</a>
+          <a class="button secondary" href="https://github.com/Anubha-pandit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/anubha-pandit" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
       <div class="hero-card" aria-label="Current focus">
         <p class="card-label">Current focus</p>
         <h2>Learning by building</h2>
         <ul class="skill-list">
+          <li>Python</li>
+          <li>Machine Learning</li>
           <li>HTML</li>
           <li>CSS</li>
           <li>JavaScript</li>
           <li>Git &amp; GitHub</li>
         </ul>
-        <p class="card-note">This page is itself a live project: designed, coded and published with GitHub Pages.</p>
+        <p class="card-note">AI/ML in Python, DSA in C++, and live projects published with GitHub Pages.</p>
       </div>
     </section>
 
     <section id="about" class="section">
       <p class="eyebrow">About</p>
-      <h2>Growing as a developer</h2>
+      <h2>Growing as an engineer</h2>
       <p class="section-copy">
-        I am a third-year BTech Information Technology student at UCET, Hazaribagh, working on improving my
-        technical skills through practical projects. My GitHub is where I practise,
-        experiment and share what I am learning.
+        I am a third-year BTech Information Technology student at the University College of Engineering
+        &amp; Technology (UCET), Hazaribagh, with a strong interest in Artificial Intelligence &amp; Machine
+        Learning and web development. I have completed internships in AI/ML and web development, and I learn
+        best by building real projects and publishing them live.
       </p>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>Education</h3>
+          <p><strong>University College of Engineering &amp; Technology (UCET)</strong><br>
+          Hazaribagh, Jharkhand, India<br>
+          BTech in Information Technology — third year, expected graduation 2028</p>
+        </article>
+        <article class="info-card">
+          <h3>Areas of interest</h3>
+          <ul class="plain-list">
+            <li>Artificial Intelligence &amp; Machine Learning</li>
+            <li>Web Development</li>
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Software Development</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <p class="eyebrow">Experience</p>
+      <h2>Internships</h2>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>AI/ML Intern — Internshala</h3>
+          <p class="card-meta">6 weeks</p>
+          <p>Hands-on internship covering core AI/ML concepts, including data preprocessing, model building
+          and evaluation using Python and standard ML libraries. Worked on guided ML projects applying
+          supervised learning algorithms, gaining exposure to the end-to-end ML workflow.</p>
+        </article>
+        <article class="info-card">
+          <h3>Web Development Intern — IBM</h3>
+          <p class="card-meta">6 weeks</p>
+          <p>Web development internship focused on front-end development using HTML, CSS and JavaScript.
+          Built and styled responsive web pages, applying industry-standard practices for layout, design
+          and interactivity.</p>
+        </article>
+      </div>
     </section>
 
     <section id="projects" class="section">
       <p class="eyebrow">Projects</p>
-      <h2>Things I have built and explored</h2>
+      <h2>All my projects, live first</h2>
       <div class="project-grid">
         <article class="project-card">
+          <p class="live-badge">● Live project</p>
           <h3>AttendWise — Attendance Tracker</h3>
-          <p>A real-life student project that calculates attendance, classes needed to reach 75%, and how many classes can safely be missed.</p>
-          <a href="https://anubha-pandit.github.io/attendance-tracker/" target="_blank" rel="noopener noreferrer">Open live project</a>
-          <br>
-          <a href="https://github.com/Anubha-pandit/attendance-tracker" target="_blank" rel="noopener noreferrer">Open repository</a>
+          <p>A real-life student project that tracks subject-wise attendance, shows safe/at-risk status
+          against a 75% target, and calculates how many classes you must attend in a row to recover — or
+          how many you can safely miss. One-tap Present/Absent updates, saved in your browser.</p>
+          <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="project-links">
+            <a href="https://anubha-pandit.github.io/attendance-tracker/" target="_blank" rel="noopener noreferrer">Open live project</a>
+            <a href="https://github.com/Anubha-pandit/attendance-tracker" target="_blank" rel="noopener noreferrer">Repository</a>
+          </p>
         </article>
         <article class="project-card">
-          <h3>Portfolio Website</h3>
-          <p>My personal portfolio project, built while learning HTML.</p>
-          <a href="https://github.com/Anubha-pandit/1.html-project" target="_blank" rel="noopener noreferrer">Open repository</a>
+          <p class="live-badge">● Live project</p>
+          <h3>Portfolio &amp; Interactive Study Planner</h3>
+          <p>This website: a responsive portfolio with dark mode and a study planner where you can add
+          tasks with subjects and priorities, tick them off, track progress, and keep everything saved in
+          your browser.</p>
+          <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <p class="project-links">
+            <a href="#planner">Try the Study Planner</a>
+            <a href="https://github.com/Anubha-pandit/Anubha-pandit.github.io" target="_blank" rel="noopener noreferrer">Repository</a>
+          </p>
+        </article>
+        <article class="project-card">
+          <h3>Data Analysis on Sample Dataset</h3>
+          <p>Exploratory data analysis in Python: data cleaning, aggregation and visualisation to uncover
+          patterns and trends, presented through clear charts and summary statistics.</p>
+          <ul class="tag-list"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul>
         </article>
         <article class="project-card">
           <h3>JavaScript Practice</h3>
-          <p>A code repository for learning JavaScript as a beginner.</p>
-          <a href="https://github.com/Anubha-pandit/javascript" target="_blank" rel="noopener noreferrer">Open repository</a>
+          <p>Beginner-friendly JavaScript practice: variables, conditions, loops, functions, arrays and
+          objects, plus mini-projects like a grade calculator, palindrome checker and word counter.</p>
+          <ul class="tag-list"><li>JavaScript</li></ul>
+          <p class="project-links">
+            <a href="https://github.com/Anubha-pandit/javascript" target="_blank" rel="noopener noreferrer">Repository</a>
+          </p>
         </article>
         <article class="project-card">
-          <h3>HTML Project 2</h3>
-          <p>Another HTML project from my learning journey.</p>
-          <a href="https://github.com/Anubha-pandit/2.html-project" target="_blank" rel="noopener noreferrer">Open repository</a>
+          <h3>First HTML Portfolio</h3>
+          <p>My first portfolio project, built while learning HTML — where the web development journey started.</p>
+          <ul class="tag-list"><li>HTML</li></ul>
+          <p class="project-links">
+            <a href="https://github.com/Anubha-pandit/1.html-project" target="_blank" rel="noopener noreferrer">Repository</a>
+          </p>
+        </article>
+        <article class="project-card">
+          <h3>Pandit’zco — HTML Project 2</h3>
+          <p>A starter web page with a changing message and an interactive practice counter, built while
+          learning HTML, CSS and JavaScript.</p>
+          <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="project-links">
+            <a href="https://github.com/Anubha-pandit/2.html-project" target="_blank" rel="noopener noreferrer">Repository</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="eyebrow">Skills</p>
+      <h2>What I work with</h2>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>Programming languages</h3>
+          <ul class="skill-list"><li>Python</li><li>Java</li><li>JavaScript</li><li>OOP</li></ul>
+          <p class="card-note">Currently learning C++ for data structures &amp; algorithms.</p>
+        </article>
+        <article class="info-card">
+          <h3>AI / ML</h3>
+          <ul class="skill-list">
+            <li>ML Fundamentals</li><li>Data Preprocessing</li><li>Model Building &amp; Evaluation</li>
+            <li>Pandas</li><li>NumPy</li><li>scikit-learn</li><li>Matplotlib</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>Web development</h3>
+          <ul class="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Web Design</li></ul>
+        </article>
+        <article class="info-card">
+          <h3>Tools &amp; core concepts</h3>
+          <ul class="skill-list">
+            <li>Git</li><li>GitHub</li><li>GitHub Pages</li>
+            <li>Data Structures</li><li>Algorithms</li><li>Leadership</li><li>Video Editing</li>
+          </ul>
         </article>
       </div>
     </section>
@@ -126,6 +237,20 @@
         <ul id="taskList" class="task-list"></ul>
         <p id="emptyState" class="empty-state" hidden>No tasks yet. Add your first study task above.</p>
       </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s connect</h2>
+      <p class="section-copy">
+        I am actively seeking research internship opportunities in AI/ML and related areas, anywhere in the
+        world, for a few months. The best way to reach me:
+      </p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:Anubhapandit76@gmail.com">Anubhapandit76@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/Anubha-pandit" target="_blank" rel="noopener noreferrer">github.com/Anubha-pandit</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/anubha-pandit" target="_blank" rel="noopener noreferrer">linkedin.com/in/anubha-pandit</a></li>
+      </ul>
     </section>
   </main>
 
